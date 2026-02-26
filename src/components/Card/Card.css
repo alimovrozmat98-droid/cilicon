@@ -1,0 +1,371 @@
+.accessories-section {
+    padding: 10px 0;
+    background: #fff;
+    font-family: 'Public Sans', sans-serif;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #191C1F;
+}
+
+.header-nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-item {
+    font-size: 14px;
+    color: #5F6C72;
+    cursor: pointer;
+}
+
+.nav-item.active {
+    color: #191C1F;
+    font-weight: 600;
+    border-bottom: 2px solid #FA8231;
+    padding-bottom: 3px;
+}
+
+.browse-link {
+    color: #FA8231;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.main-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 312px;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.products-grid-8 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.acc-single-card {
+    border: 1px solid #E4E7E9;
+    padding: 16px;
+    border-radius: 4px;
+    position: relative;
+    transition: 0.3s;
+    background: #fff;
+}
+
+.acc-single-card:hover {
+    border-color: #FA8231;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.acc-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 10px;
+    font-size: 10px;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 2px;
+    z-index: 5;
+}
+
+.blue {
+    background: #2DA5F3;
+}
+
+.red {
+    background: #EE5858;
+}
+
+.green {
+    background: #2DB224;
+}
+
+.yellow {
+    background: #EFD33D;
+    color: #000;
+}
+
+.acc-img-box {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.acc-img-box img {
+    max-height: 100%;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.acc-hover-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.02);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.acc-single-card:hover .acc-hover-layer {
+    opacity: 1;
+}
+
+.h-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.h-circle:hover {
+    background: #FA8231;
+    color: #fff;
+}
+
+.orange-bg {
+    background: #FA8231;
+    color: #fff;
+}
+
+.acc-stars-row {
+    color: #FA8231;
+    font-size: 11px;
+    margin: 12px 0 8px;
+}
+
+.acc-count {
+    color: #929FA5;
+    margin-left: 5px;
+}
+
+.acc-name {
+    font-size: 14px;
+    color: #191C1F;
+    font-weight: 400;
+    line-height: 1.4;
+    height: 40px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.acc-new {
+    color: #2DA5F3;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.acc-old {
+    text-decoration: line-through;
+    color: #929FA5;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+.sidebar-banners {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.sidebar-yellow-box {
+    background: #F3DE6D;
+    padding: 32px 24px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.side-main-img {
+    width: 140px;
+    margin-bottom: 20px;
+}
+
+.sidebar-yellow-box h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.sidebar-yellow-box p {
+    font-size: 14px;
+    color: #475156;
+    margin-bottom: 20px;
+}
+
+.price-info-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.price-tag-white {
+    background: #fff;
+    padding: 8px 12px;
+    font-weight: 700;
+    border-radius: 2px;
+    border: 1px solid #E4E7E9;
+}
+
+.sidebar-dark-box {
+    background: #124261;
+    padding: 32px 24px;
+    border-radius: 4px;
+    text-align: center;
+    color: #fff;
+}
+
+.summer-badge {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 2px;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.sidebar-dark-box h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.text-yellow {
+    color: #EFD33D;
+}
+
+.btn-action-orange {
+    background: #FA8231;
+    color: #fff;
+    border: none;
+    width: 100%;
+    padding: 14px;
+    font-weight: 700;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-action-blue {
+    background: #2DA5F3;
+    color: #fff;
+    border: none;
+    width: 100%;
+    padding: 14px;
+    font-weight: 700;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.macbook-promo-footer {
+    background: #FFE7D6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 60px 80px;
+    margin-top: 40px;
+    position: relative;
+}
+
+.mac-badge-save {
+    background: #2DA5F3;
+    color: #fff;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 2px;
+}
+
+.mac-text-side h2 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #191C1F;
+    margin: 20px 0;
+}
+
+.mac-text-side p {
+    font-size: 18px;
+    color: #475156;
+    margin-bottom: 30px;
+    max-width: 440px;
+}
+
+.large-btn {
+    width: auto;
+    padding: 16px 36px;
+}
+
+.mac-img-side {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.mac-img-side img {
+    width: 500px;
+}
+
+.price-bubble-float {
+    position: absolute;
+    top: -10px;
+    left: 100px;
+    width: 95px;
+    height: 95px;
+    background: #fff;
+    border: 4px solid #FFE7D6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 22px;
+    color: #191C1F;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
